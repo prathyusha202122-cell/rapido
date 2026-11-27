@@ -1,0 +1,420 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar-brand img {
+    width: 110px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.nav-link {
+    color: black !important;
+    font-weight: 600;
+    margin: 0 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #f5b400 !important;
+}
+
+.downloadapp {
+    display: inline-block;
+    background-color: #f5b400;
+    color: black;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+.downloadapp:hover {
+    background-color: black;
+    color: white;
+}
+
+/* HERO SECTION */
+
+#main-page {
+    background-color: #fff9e6;
+    padding: 80px 0;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.sec1para {
+    font-size: 20px;
+    margin: 25px 0;
+    color: #555;
+}
+
+.location-input {
+    margin-bottom: 18px;
+    max-width: 430px;
+    height: 55px;
+}
+
+.location-input .input-group-text {
+    background-color: white;
+    border-right: none;
+}
+
+.location-input .form-control {
+    border-left: none;
+}
+
+.location-input .form-control:focus {
+    box-shadow: none;
+    border-color: #ced4da;
+}
+
+.bookride {
+    background-color: #f5b400;
+    color: black;
+    border: none;
+    padding: 15px 45px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.bookride:hover {
+    background-color: black;
+    color: white;
+}
+
+.hero-image img {
+    width: 100%;
+}
+
+/* SERVICES */
+
+#services {
+    padding: 50px 0;
+}
+
+.services-heading {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 45px;
+}
+
+.service-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card .card-body {
+    padding: 25px;
+}
+
+.service-card .card-title {
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.service-card .card-text {
+    color: #666;
+}
+
+.service-card img {
+    height: 190px;
+    width: 100%;
+    object-fit: contain;
+    padding: 10px;
+}
+
+/* WHAT WE OFFER */
+
+.sec3 {
+    padding: 55px 0;
+    text-align: center;
+}
+
+.sec3 h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.offer-card {
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-8px);
+}
+
+.offer-card img {
+    height: 200px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+.offer-card .card-body {
+    padding: 20px;
+}
+
+.offer-card .card-title {
+    font-weight: bold;
+}
+
+/* EARN WITH RAPIDO */
+
+.sec4 {
+    background-color: #181818;
+    padding: 65px 0;
+    border-radius: 15px;
+}
+
+.captain-image {
+    width: 75%;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+.captain-content {
+    color: white;
+    padding: 30px;
+}
+
+.captain-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.captain-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 25px 0;
+}
+
+/* WHY CHOOSE RAPIDO */
+
+#why-rapido h1 {
+    font-weight: bold;
+}
+
+.why-card {
+    padding: 30px 20px;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.why-card h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.why-card h4 {
+    font-weight: bold;
+}
+
+.why-card p {
+    color: #666;
+    margin-top: 15px;
+}
+
+/* SAFETY */
+
+.safety-section {
+    background-color: #fff9e6;
+}
+
+.safety-section h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.safety-section p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 25px 0;
+}
+
+.safety-image {
+    max-height: 300px;
+    object-fit: contain;
+}
+
+/* DOWNLOAD APP */
+
+.download-section {
+    background-color: #f5b400;
+}
+
+.download-section h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.download-section p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.download-buttons .btn {
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* FAQ */
+
+.faq-section h1 {
+    font-weight: bold;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #fff4cc;
+    color: black;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #181818;
+    color: white;
+    padding: 55px 0 20px;
+}
+
+footer h3 {
+    color: #f5b400;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+footer h5 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin-bottom: 12px;
+}
+
+footer ul li a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+footer ul li a:hover {
+    color: #f5b400;
+}
+
+footer hr {
+    border-color: #777;
+}
+
+.copyright {
+    text-align: center;
+    color: #aaa;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding: 20px 0;
+    }
+
+    .downloadapp {
+        margin: 10px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+    }
+
+    .captain-content {
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    #main-page {
+        padding: 50px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .sec1para {
+        font-size: 16px;
+    }
+
+    .services-heading,
+    .sec3 h1 {
+        font-size: 30px;
+    }
+
+    .captain-content h1 {
+        font-size: 35px;
+    }
+
+    .safety-section h1,
+    .download-section h1 {
+        font-size: 30px;
+    }
+
+}
